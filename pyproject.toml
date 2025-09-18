@@ -15,7 +15,7 @@ classifiers = [
     "Programming Language :: Python :: 3",
     
 ]
-requires-python = "~=3.10.0"
+requires-python = ">=3.10.0"
 
 
 [tool.ruff]
@@ -30,3 +30,8 @@ extend-select = ["I"]  # Add import sorting
 known-first-party = ["adv_mla_lab_4"]
 force-sort-within-sections = true
 
+
+[tool.poetry.dependencies]
+jupyterlab = "4.2.3"
+pandas = "2.2.2"
+scikit-learn = "1.5.1"
